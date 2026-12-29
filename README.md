@@ -1,16 +1,6 @@
-# DvPPlayground
+# Shielded Delivery vs Payment
 
-Money issuer institute: 
-
-Buyer:
-
-Payment smart contract:
-
-Security issuer:
-
-Seller:
-
-Security smart contract:
+Experimental impelementation of a shielded delivery vs payment mechanism
 
 
 
